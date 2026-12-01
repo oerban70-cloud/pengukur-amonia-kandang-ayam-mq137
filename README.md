@@ -5,7 +5,7 @@ ini mengukur kadar amonia (NH3) di udara kandang dan menampilkannya di LCD —
 plus buzzer dan LED merah begitu angka melewati 25 ppm, supaya kamu tahu
 kapan membuka ventilasi atau mengganti alas kandang, sebelum ayam sakit.
 
-> 🎥 **Video demo (YouTube Shorts):** link menyusul setelah upload
+> 🎥 **Video demo (YouTube Shorts):** https://www.youtube.com/shorts/ZAWsWujqJnk
 
 ## Cara kerja
 
